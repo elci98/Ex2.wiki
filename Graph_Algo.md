@@ -6,8 +6,20 @@
 ### 2. public void init(String file_name).
 * initialize new graph from given serializable file.
 * the following algorithms of this class will be preformed on this graph.
-### public void save(String file_name)
+### 3. public void save(String file_name)
 * save the current graph to serializable file.
-### public boolean isConnected()
+### 4. public boolean isConnected()
 * returns true if the current graph is strongly connected, false otherwise.
-* this method uses
+* this method uses DFS algorithm to check whether we can reach every vertex in the graph from the current vertex, 
+if this is true for every vertex in the graph i.e the graph is strongly connected.
+* this method uses two auxiliary functions:
+* **private void isConnected_Recursive(Collection<edge_data> edge)** :
+for marking every vertex we've reached on current iteration.
+* **private boolean checkTag()** : 
+to check whether we reached every vertex in this iteration.
+### 5. public double shortestPathDist(int src, int dest)
+
+
+
+
+
