@@ -9,4 +9,7 @@
 * edges will appear as blue lines between two vertices.
 * the direction of the edge will show up as green dot near to dest vertex.
 * the weight of every edge will appear in the middle of the edge.
-example:
+
+***
+
+<a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up3/ynzmt3zmyjt2.png" border="0" alt="ללא שם" /></a>
