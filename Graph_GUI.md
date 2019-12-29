@@ -7,4 +7,6 @@
 * @param g- the graph to draw on the GUI window.
 * vertices will appear as red dots.
 * edges will appear as blue lines between two vertices.
-* the direction of the edge will 
+* the direction of the edge will show up as green dot near to dest vertex.
+* the weight of every edge will appear in the middle of the edge.
+example:
